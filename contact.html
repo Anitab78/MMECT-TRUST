@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us — MMECT</title>
+    <link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR4nGNgYAAAAAMAASsJTYQAAAAASUVORK5CYII=">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet" href="menu.css">
+    <script defer src="menu.js"></script>
+    <script defer src="contact.js"></script>
+        <script defer src="index.js"></script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Montserrat:wght@600;700;800&family=Playfair+Display:wght@400;700;800;900&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="inner-page">
+   
+<div id="full-screen-menu" class="mobile-only-overlay">
+    <div class="menu-header">
+        <div class="brand-wrapper">
+            <div class="logo-area">
+                <img src="assets/logo.jpeg" alt="MMECT Logo">
+            </div>
+            <span class="trust-name">Mannam Memorial Educational and Charitable Trust</span>
+        </div>
+        <button class="close-icon" id="menu-close-btn">&times;</button>
+    </div>
+
+    <div class="menu-content">
+        <div class="menu-section">
+            <h4 class="menu-label">INSTITUTIONS</h4>
+            <ul class="menu-links">
+                <li><a href="institutions.html#MMET">MMET <span>→</span></a></li>
+                <li><a href="institutions.html#VIDYAMANDIR">KNSS Vidyamandir <span>→</span></a></li>
+            </ul>
+        </div>
+
+        <div class="menu-section">
+            <h4 class="menu-label">QUICK LINKS</h4>
+            <ul class="menu-links">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="patron.html">Management</a></li>
+                <li><a href="endowment-fund.html">Endowment Fund</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact / Reach Us</a></li>
+            </ul>
+        </div>
+    </div>
+</div>
+ <header class="navbar">
+    <div class="navbar-inner">
+      <div class="brand-row">
+        <div class="brand-wrapper">
+          <div class="logo-area nav-logo-area">
+            <img src="assets/logo.jpeg" alt="MMECT Logo" class="nav-logo-image">
+          </div>
+          <span class="trust-name">Mannam Memorial Educational and Charitable Trust</span>
+        </div>
+      </div>
+
+      <div class="nav-row">
+        <ul class="nav-links">
+          <li><a href="home.html">Home</a></li>
+          <li class="nav-item has-dropdown">
+            <a href="about.html">About Us &#9662;</a>
+            <div class="dropdown">
+              <a href="about.html#about-mmect">About MMECT</a>
+              <a href="about.html#history">History</a>
+              <a href="about.html#vision-mission">Vision &amp; Mission</a>
+              <a href="about.html#objects-of-trust">Objects of the Trust</a>
+            </div>
+          </li>
+           <li><a href="patron.html">Management</a></li>
+          <li><a href="endowment-fund.html">Endowment Fund</a></li>
+          <li class="nav-item has-dropdown">
+            <a href="institutions.html">Institutions &#9662;</a>
+            <div class="dropdown">
+              <a href="institutions.html#MMET">MMET</a>
+              <a href="institutions.html#VIDYAMANDIR">KNSS Vidyamandir</a>
+            </div>
+          </li>
+         
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <div class="nav-right">
+          <button class="menu-toggle" id="menu-toggle-btn" aria-label="Open menu">&#9776;</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+
+    <main class="contact-main">
+        <section class="contact-hero">
+            <div class="container">
+                <!-- <span class="sub-title reveal">Get in Touch</span> -->
+                <h1 class="main-title reveal">Let's start a <br><span class="accent-text">Conversation</span></h1>
+            </div>
+        </section>
+
+        <section class="contact-wrapper container">
+            <div class="contact-grid">
+                <div class="contact-info reveal-left">
+                    <div class="info-item">
+                        <div class="info-icon">📍</div>
+                        <div class="info-text">
+                            <h3>Visit Us</h3>
+                            <p>8 Patel G Kullappa Road, Bengaluru, 560084, Karnataka, India</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">📞</div>
+                        <div class="info-text">
+                            <h3>Call Us</h3>
+                            <p>+080-25450522 (Office) +91 7259648179, 9845371206, 9606914480</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">✉️</div>
+                        <div class="info-text">
+                            <h3>Email Us</h3>
+                            <p>mmetschool@gmail.com</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-container reveal-right">
+                    <form id="mmect-contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" required placeholder=" ">
+                            <label for="name">Your Name</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" required placeholder=" ">
+                            <label for="email">Email Address</label>
+                        </div>
+                        <div class="form-group">
+                            <select id="subject">
+                                <option value="" disabled selected>Select Subject</option>
+                                <option value="admission">Admissions</option>
+                                <option value="charity">Charitable Trust</option>
+                                <option value="general">General Inquiry</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="5" required placeholder=" "></textarea>
+                            <label for="message">How can we help?</label>
+                        </div>
+                        <button type="submit" class="submit-btn">
+                            <span>Send Message</span>
+                            <div class="btn-hover"></div>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section class="map-section reveal-up">
+            <div class="map-container">
+                <a href="https://www.google.com/maps?q=8%20Patel%20G%20Kullappa%20Road%2C%20Bengaluru%2C%20560084%2C%20Karnataka%2C%20India" target="_blank" rel="noopener noreferrer" style="display:block;pointer-events:auto;">
+                    <iframe src="https://www.google.com/maps?q=8%20Patel%20G%20Kullappa%20Road%2C%20Bengaluru%2C%20560084%2C%20Karnataka%2C%20India&amp;output=embed" width="100%" height="450" style="border:0;pointer-events:none;" allowfullscreen="" loading="lazy"></iframe>
+                </a>
+            </div>
+        </section>
+    </main>
+ <footer class="site-footer" role="contentinfo" aria-labelledby="footer-title">
+    <div class="footer-inner">
+      <div class="footer-grid" aria-hidden="false">
+        <div class="footer-col brand-col">
+          <img src="assets/logo.jpeg" alt="MMECT logo" class="footer-logo" loading="lazy" decoding="async">
+          <h3 class="footer-brand-title">MMECT</h3>
+          <p class="footer-desc">
+            Mannam Memorial Educational &amp; Charitable Trust (MMECT) empowers future
+            generations through value-based education, community programmes and scholarships.
+          </p>
+        </div>
+
+        <nav class="footer-col footer-nav" aria-label="Quick links">
+          <h4 class="footer-title">Quick Links</h4>
+          <ul>
+            <li><a href="home.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="patron.html">Management</a></li>
+            <li><a href="institutions.html">Institutions</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact / Reach Us</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-col inst-col" aria-label="Institutions">
+          <h4 class="footer-title">Institutions</h4>
+          <ul class="inst-list">
+            <li><a href="institutions.html#MMET">MMET</a></li>
+            <li><a href="institutions.html#VIDYAMANDIR">KNSS Vidyamandir</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col head-col" aria-label="Head office">
+          <h4 class="footer-title">Head Office</h4>
+          <div class="head-office">
+            <div class="contact-line"><span class="contact-icon" aria-hidden="true">&#128205;</span> 8 Patel G Kullappa Road, Bengaluru, 560084, Karnataka, India</div>
+            <div class="contact-line"><span class="contact-icon" aria-hidden="true">&#128222;</span> <a href="tel:+918025450522">+080-25450522</a></div>
+            <div class="contact-line"><span class="contact-icon" aria-hidden="true">&#9993;</span> <a href="mailto:mmetschool@gmail.com">mmetschool@gmail.com</a></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom" role="note" aria-label="Copyright and legal">
+        <div class="footer-bottom-inner">
+          <div class="copyright">
+            &copy; 2026 Mannam Memorial Educational and Charitable Trust (MMECT). All Rights Reserved.
+          </div>
+          <div class="footer-legal-links"></div>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

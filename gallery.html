@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery &mdash; MMECT</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR4nGNgYAAAAAMAASsJTYQAAAAASUVORK5CYII=">
+
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="menu.css">
+<link rel="stylesheet" href="gallery.css">
+
+<script defer src="menu.js"></script>
+<script defer src="index.js"></script>
+<script defer src="gallery.js"></script>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Montserrat:wght@600;700;800&family=Playfair+Display:wght@400;700;800;900&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="inner-page">
+
+<div id="full-screen-menu" class="mobile-only-overlay">
+    <div class="menu-header">
+        <div class="brand-wrapper">
+            <div class="logo-area">
+                <img src="assets/logo.jpeg" alt="MMECT Logo">
+            </div>
+            <span class="trust-name">Mannam Memorial Educational and Charitable Trust</span>
+        </div>
+        <button class="close-icon" id="menu-close-btn">&times;</button>
+    </div>
+
+    <div class="menu-content">
+        <div class="menu-section">
+            <h4 class="menu-label">INSTITUTIONS</h4>
+            <ul class="menu-links">
+                <li><a href="institutions.html#MMET">MMET <span>&rarr;</span></a></li>
+                <li><a href="institutions.html#VIDYAMANDIR">KNSS Vidyamandir <span>&rarr;</span></a></li>
+            </ul>
+        </div>
+
+        <div class="menu-section">
+            <h4 class="menu-label">QUICK LINKS</h4>
+            <ul class="menu-links">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="patron.html">Management</a></li>
+                <li><a href="endowment-fund.html">Endowment Fund</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact / Reach Us</a></li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<header class="navbar">
+    <div class="navbar-inner">
+      <div class="brand-row">
+        <div class="brand-wrapper">
+          <div class="logo-area nav-logo-area">
+            <img src="assets/logo.jpeg" alt="MMECT Logo" class="nav-logo-image">
+          </div>
+          <span class="trust-name">Mannam Memorial Educational and Charitable Trust</span>
+        </div>
+      </div>
+
+      <div class="nav-row">
+        <ul class="nav-links">
+          <li><a href="home.html">Home</a></li>
+          <li class="nav-item has-dropdown">
+            <a href="about.html">About Us &#9662;</a>
+            <div class="dropdown">
+              <a href="about.html#about-mmect">About MMECT</a>
+              <a href="about.html#history">History</a>
+              <a href="about.html#vision-mission">Vision &amp; Mission</a>
+              <a href="about.html#objects-of-trust">Objects of the Trust</a>
+            </div>
+          </li>
+          <li><a href="patron.html">Management</a></li>
+          <li><a href="endowment-fund.html">Endowment Fund</a></li>
+          <li class="nav-item has-dropdown">
+            <a href="institutions.html">Institutions &#9662;</a>
+            <div class="dropdown">
+              <a href="institutions.html#MMET">MMET</a>
+              <a href="institutions.html#VIDYAMANDIR">KNSS Vidyamandir</a>
+            </div>
+          </li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <div class="nav-right">
+          <button class="menu-toggle" id="menu-toggle-btn" aria-label="Open menu">&#9776;</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+<main class="gallery-page">
+    <section class="gallery-hero">
+        <div class="gallery-shell">
+            <h1 class="gallery-title">Moments That Reflect Our Journey</h1>
+            <div class="gallery-divider"></div>
+        </div>
+    </section>
+
+    <section class="gallery-section" id="leadership-legacy">
+        <div class="gallery-shell">
+            <article class="gallery-feature">
+                <img src="assets/legacybanner.jpeg" alt="Leadership and ceremonial moments on stage" class="gallery-feature-image" loading="lazy" decoding="async">
+                <div class="gallery-feature-overlay">
+                    <h2>Moments of Leadership &amp; Legacy</h2>
+                </div>
+            </article>
+
+            <div class="gallery-grid">
+                <figure class="gallery-card"><img src="assets/legacy1.jpeg" alt="Leadership and ceremonial moment 1" loading="lazy" decoding="async"></figure>
+                <figure class="gallery-card"><img src="assets/legacy2.jpeg" alt="Leadership and ceremonial moment 2" loading="lazy" decoding="async"></figure>
+                <figure class="gallery-card"><img src="assets/legacy3.jpeg" alt="Leadership and ceremonial moment 3" loading="lazy" decoding="async"></figure>
+                <figure class="gallery-card"><img src="assets/legacy4.jpeg" alt="Leadership and ceremonial moment 4" loading="lazy" decoding="async"></figure>
+                <figure class="gallery-card extra-photo"><img src="assets/legacy5.jpeg" alt="Leadership and ceremonial moment 5" loading="lazy" decoding="async"></figure>
+                <figure class="gallery-card extra-photo"><img src="assets/legacy6.jpeg" alt="Leadership and ceremonial moment 6" loading="lazy" decoding="async"></figure>
+                <figure class="gallery-card extra-photo"><img src="assets/legacy7.png" alt="Leadership and ceremonial moment 7" loading="lazy" decoding="async"></figure>
+                <figure class="gallery-card extra-photo"><img src="assets/legacy8.png" alt="Leadership and ceremonial moment 8" loading="lazy" decoding="async"></figure>
+            </div>
+
+            <div class="gallery-actions">
+                <a class="gallery-toggle" href="gallery-detail.html?section=leadership-legacy">See More</a>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="gallery-section" id="annual-day-celebrations">
+        <div class="gallery-shell">
+            <article class="gallery-feature">
+                <img src="assets/annualdaybanner.jpeg" alt="Annual day celebration on stage" class="gallery-feature-image" loading="lazy" decoding="async">
+                <div class="gallery-feature-overlay">
+                    <h2>Annual Day &amp; Celebrations</h2>
+                </div>
+            </article>
+
+            <div class="gallery-grid">
+                <figure class="gallery-card"><img src="assets/annualday1.jpeg" alt="Annual day stage programme" loading="lazy" decoding="async"></figure>
+                <figure class="gallery-card"><img src="assets/annualday2.jpeg" alt="Students during annual celebration" loading="lazy" decoding="async"></figure>
+                <figure class="gallery-card"><img src="assets/annualday3.jpeg" alt="Cultural programme during annual day" loading="lazy" decoding="async"></figure>
+                <figure class="gallery-card"><img src="assets/annualday4.jpeg" alt="Institutional annual day gathering" loading="lazy" decoding="async"></figure>
+                <figure class="gallery-card extra-photo"><img src="assets/annualday5.jpeg" alt="Annual day participants on stage" loading="lazy" decoding="async"></figure>
+                <figure class="gallery-card extra-photo"><img src="assets/annualday6.jpeg" alt="Audience and annual day participants" loading="lazy" decoding="async"></figure>
+                <figure class="gallery-card extra-photo"><img src="assets/annualday7.jpeg" alt="Special event performance at annual day" loading="lazy" decoding="async"></figure>
+                <figure class="gallery-card extra-photo"><img src="assets/annualday8.jpeg" alt="Students during annual celebration programme" loading="lazy" decoding="async"></figure>
+            </div>
+
+            <div class="gallery-actions">
+                <a class="gallery-toggle" href="gallery-detail.html?section=annual-day-celebrations">See More</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallery-section" id="sports-athletics">
+        <div class="gallery-shell">
+            <article class="gallery-feature">
+                <img src="assets/sportsbanner.jpeg" alt="Students participating in sports event" class="gallery-feature-image" loading="lazy" decoding="async">
+                <div class="gallery-feature-overlay">
+                    <h2>Sports &amp; Athletics</h2>
+                </div>
+            </article>
+
+            <div class="gallery-grid">
+                <figure class="gallery-card"><img src="assets/sport1.jpeg" alt="Sports activity at school" loading="lazy" decoding="async"></figure>
+                <figure class="gallery-card"><img src="assets/sport2.jpeg" alt="Students during athletics event" loading="lazy" decoding="async"></figure>
+                <figure class="gallery-card"><img src="assets/sport3.jpeg" alt="Sports event participation" loading="lazy" decoding="async"></figure>
+                <figure class="gallery-card"><img src="assets/sport4.jpeg" alt="Students gathered for sports programme" loading="lazy" decoding="async"></figure>
+                <figure class="gallery-card extra-photo"><img src="assets/sport5.jpeg" alt="Outdoor student event" loading="lazy" decoding="async"></figure>
+                <figure class="gallery-card extra-photo"><img src="assets/sport6.jpeg" alt="Sports day activity" loading="lazy" decoding="async"></figure>
+                <figure class="gallery-card extra-photo"><img src="assets/sport7.jpeg" alt="Athletic participation by students" loading="lazy" decoding="async"></figure>
+                <figure class="gallery-card extra-photo"><img src="assets/sport8.jpeg" alt="Team gathering during sports programme" loading="lazy" decoding="async"></figure>
+                <!-- <figure class="gallery-card extra-photo"><img src="assets/sport9.jpeg" alt="School sports moment" loading="lazy" decoding="async"></figure> -->
+                <figure class="gallery-card extra-photo"><img src="assets/sport10.jpeg" alt="Students in sports formation" loading="lazy" decoding="async"></figure>
+            </div>
+
+            <div class="gallery-actions">
+                <a class="gallery-toggle" href="gallery-detail.html?section=sports-athletics">See More</a>
+            </div>
+        </div>
+    </section>
+
+     <section class="gallery-section" id="scouts-guides">
+        <div class="gallery-shell">
+            <article class="gallery-feature">
+                <img src="assets/scoutbanner.png" alt="Students in scouts and guides activity" class="gallery-feature-image" loading="lazy" decoding="async">
+                <div class="gallery-feature-overlay">
+                    <h2>Scouts &amp; Guides</h2>
+                </div>
+            </article>
+
+            <div class="gallery-grid">
+                <figure class="gallery-card"><img src="assets/scout1.jpeg" alt="Students in scouts and guides activity" loading="lazy" decoding="async"></figure>
+                <figure class="gallery-card"><img src="assets/scout2.jpeg" alt="Group participation in scouts programme" loading="lazy" decoding="async"></figure>
+                <figure class="gallery-card"><img src="assets/scout3.jpeg" alt="Students assembled for scout activity" loading="lazy" decoding="async"></figure>
+                <figure class="gallery-card"><img src="assets/scout4.jpeg" alt="Students in co-curricular activity" loading="lazy" decoding="async"></figure>
+                <figure class="gallery-card extra-photo"><img src="assets/scout5.jpeg" alt="Scouts and guides team gathering" loading="lazy" decoding="async"></figure>
+                <figure class="gallery-card extra-photo"><img src="assets/scout6.jpeg" alt="Students in disciplined formation" loading="lazy" decoding="async"></figure>
+                <figure class="gallery-card extra-photo"><img src="assets/scout7.jpeg" alt="Group presentation during scout activity" loading="lazy" decoding="async"></figure>
+                <figure class="gallery-card extra-photo"><img src="assets/scout8.jpeg" alt="School scouts gathering" loading="lazy" decoding="async"></figure>
+                <figure class="gallery-card extra-photo"><img src="assets/scout9.jpeg" alt="Institutional scout team activity" loading="lazy" decoding="async"></figure>
+                <figure class="gallery-card extra-photo"><img src="assets/scout10.jpeg" alt="Student participation in service activity" loading="lazy" decoding="async"></figure>
+            </div>
+
+            <div class="gallery-actions">
+                <a class="gallery-toggle" href="gallery-detail.html?section=scouts-guides">See More</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallery-section" id="classroom-learning">
+        <div class="gallery-shell">
+            <article class="gallery-feature">
+                <img src="assets/Academicbanner.jpeg" alt="Students participating in academic programmes" class="gallery-feature-image" loading="lazy" decoding="async">
+                <div class="gallery-feature-overlay">
+                    <h2>Academic Programmes</h2>
+                </div>
+            </article>
+
+            <div class="gallery-grid">
+                <figure class="gallery-card"><img src="assets/Academic1.jpeg" alt="Students in an academic session" loading="lazy" decoding="async"></figure>
+                <figure class="gallery-card"><img src="assets/Academic2.jpeg" alt="Students participating in academic activity" loading="lazy" decoding="async"></figure>
+                <figure class="gallery-card"><img src="assets/Academic3.jpeg" alt="Academic learning environment" loading="lazy" decoding="async"></figure>
+                <figure class="gallery-card"><img src="assets/Academic4.jpeg" alt="Students engaged in study" loading="lazy" decoding="async"></figure>
+                <figure class="gallery-card extra-photo"><img src="assets/Academic5.jpeg" alt="Teacher with students in class" loading="lazy" decoding="async"></figure>
+                <figure class="gallery-card extra-photo"><img src="assets/Academic6.jpeg" alt="Student participation in academic programme" loading="lazy" decoding="async"></figure>
+                <figure class="gallery-card extra-photo"><img src="assets/Academic7.jpeg" alt="Academic interaction inside classroom" loading="lazy" decoding="async"></figure>
+                <figure class="gallery-card extra-photo"><img src="assets/Academic8.jpeg" alt="Focused classroom session" loading="lazy" decoding="async"></figure>
+                <figure class="gallery-card extra-photo"><img src="assets/Academic9.jpeg" alt="Students listening during lesson" loading="lazy" decoding="async"></figure>
+                <figure class="gallery-card extra-photo"><img src="assets/Academic10.jpeg" alt="Learners during academic programme" loading="lazy" decoding="async"></figure>
+            </div>
+
+            <div class="gallery-actions">
+                <a class="gallery-toggle" href="gallery-detail.html?section=classroom-learning">See More</a>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer class="site-footer" role="contentinfo" aria-labelledby="footer-title">
+    <div class="footer-inner">
+      <div class="footer-grid" aria-hidden="false">
+        <div class="footer-col brand-col">
+          <img src="assets/logo.jpeg" alt="MMECT logo" class="footer-logo" loading="lazy" decoding="async">
+          <h3 class="footer-brand-title">MMECT</h3>
+          <p class="footer-desc">
+            Mannam Memorial Educational &amp; Charitable Trust (MMECT) empowers future
+            generations through value-based education, community programmes and scholarships.
+          </p>
+        </div>
+
+        <nav class="footer-col footer-nav" aria-label="Quick links">
+          <h4 class="footer-title">Quick Links</h4>
+          <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="patron.html">Management</a></li>
+            <li><a href="institutions.html">Institutions</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact / Reach Us</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-col inst-col" aria-label="Institutions">
+          <h4 class="footer-title">Institutions</h4>
+          <ul class="inst-list">
+            <li><a href="institutions.html#MMET">MMET</a></li>
+            <li><a href="institutions.html#VIDYAMANDIR">KNSS Vidyamandir</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col head-col" aria-label="Head office">
+          <h4 class="footer-title">Head Office</h4>
+          <div class="head-office">
+            <div class="contact-line"><span class="contact-icon" aria-hidden="true">&#128205;</span> 8 Patel G Kullappa Road, Bengaluru, 560084, Karnataka, India</div>
+            <div class="contact-line"><span class="contact-icon" aria-hidden="true">&#128222;</span> <a href="tel:+918025450522">+080-25450522</a></div>
+            <div class="contact-line"><span class="contact-icon" aria-hidden="true">&#9993;</span> <a href="mailto:mmetschool@gmail.com">mmetschool@gmail.com</a></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom" role="note" aria-label="Copyright and legal">
+        <div class="footer-bottom-inner">
+          <div class="copyright">
+            &copy; 2026 Mannam Memorial Educational and Charitable Trust (MMECT). All Rights Reserved.
+          </div>
+          <div class="footer-legal-links"></div>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
